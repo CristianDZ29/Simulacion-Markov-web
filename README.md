@@ -29,8 +29,7 @@ El modelo trabaja con:
 - Python 3
 - NumPy
 - Pandas
-- Matplotlib
-- Jupyter Notebook
+- COLAB
 
 ---
 
@@ -59,10 +58,10 @@ cd Simulacion-Markov-web
 pip install numpy pandas matplotlib notebook
 ```
 
-## 3. Ejecutar Jupyter Notebook
+## 3. Ejecutar Jupyter Notebook o VS Code
 
 ```bash
-jupyter notebook
+jupyter notebook o .code
 ```
 
 Abrir el archivo:
@@ -70,7 +69,7 @@ Abrir el archivo:
 ```bash
 Comportamiento_del_Usuario_Web.ipynb
 ```
-
+ - la simulación también se puede ejecutar de forma online usando: https://colab.research.google.com/
 ---
 
 # Funcionamiento del Proyecto
